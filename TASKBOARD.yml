@@ -1,0 +1,22 @@
+- name: Sprint 0 — Bootstrap
+  items:
+    - Criar repo do template e copiar pacote App Factory
+    - Preencher APP_SPEC_TEMPLATE.md
+    - Definir contrato inicial em BACKEND_CONTRACT.yaml
+    - Gerar scaffolding Flutter (tema, rotas, camadas MVVM)
+    - Configurar Auth (Apple/Google/Email)
+    - Instrumentar Analytics mínimos
+    - AdService com slots e mocks
+
+- name: Sprint 1 — Fluxo Core + Ads
+  items:
+    - Entregar 3–5 telas core
+    - Conectar backend conforme contrato
+    - Inserir Banner/Interstitial e 1 rewarded significativo
+    - Validar eventos e caps
+
+- name: Sprint 2 — Retenção + Growth
+  items:
+    - Empty states + loop diário + push básico
+    - Assets de loja e primeiros anúncios pagos
+    - QA completo e release inicial

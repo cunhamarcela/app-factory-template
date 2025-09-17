@@ -1,0 +1,29 @@
+version: 1
+entities:
+  user_profile:
+    table: profiles
+    fields:
+      id: uuid pk
+      name: text
+      email: text unique
+      photo_url: text?
+  app_item:
+    table: app_items
+    fields:
+      id: uuid pk
+      title: text
+      body: text
+      created_at: timestamptz
+endpoints:
+  list_items:
+    method: GET
+    path: /items
+    returns: [app_item]
+  create_item:
+    method: POST
+    path: /items
+    body: {title: string, body: string}
+    returns: app_item
+rules:
+  auth_required: true
+  rate_limit_rpm: 120
